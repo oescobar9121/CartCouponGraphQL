@@ -1,0 +1,10 @@
+type Query {
+    getCouponsToCart(cart_id: String!): [Coupon] @resolver(class: "OEscobar\\CartCouponGraphQL\\Model\\Resolver\\CouponResolver") @doc(description: "Get available coupons for a cart")
+}
+
+type Coupon {
+    rule_id: Int! @doc(description: "Response rule_id")
+    code: String! @doc(description: "Response code")
+    name: String! @doc(description: "Response name")
+    description: String @doc(description: "Response description")
+}

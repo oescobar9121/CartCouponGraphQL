@@ -1,0 +1,28 @@
+{
+    "name": "oescobar/module-cart-coupon-graphql",
+    "description": "GraphQL extension to manage cart coupons in Magento 2",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": [
+        "OSL-3.0",
+        "AFL-3.0"
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "OEscobar\\CartCouponGraphQL\\": ""
+        }
+    },
+    "require": {
+        "php": ">=7.4",
+        "oescobar/module-graphql-authorization": "*"
+    },
+    "authors": [
+        {
+            "name": "Osvaldo Escobar Arrieta",
+            "email": "oescobar2101@gmail.com"
+        }
+    ]
+}
